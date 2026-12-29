@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+.DS_Store
+android/.gradle
+android/build
+android/app/build
+android/local.properties
+*.keystore
+test-results
+playwright-report
+screenshots
+.tools
+.env
+public/tesseract/
