@@ -32,7 +32,7 @@ It is a local-first **PWA** (installable on Android from Chrome, works offline) 
 
 ## Run it on the web
 
-Requirements: **Node 20+** (developed on Node 26) and npm.
+Requirements: **Node 24+** (developed on Node 26; the Capacitor CLI used for the Android build refuses anything older than 24) and npm.
 
 ```bash
 cd kagaz

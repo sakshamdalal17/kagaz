@@ -4,6 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Kagaz — a handmade reading room for PDFs, newspapers, books, images, and pasted text.",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "tsc --noEmit && vite build",
